@@ -1,0 +1,26 @@
+[project]
+name = "mcp-research-lab"
+version = "0.1.0"
+description = "An MCP + LangChain + DeepSeek research-to-implementation copilot."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "OpenAI Assistant" }]
+dependencies = [
+  "mcp>=1.2.0",
+  "langchain>=0.2.14",
+  "langchain-openai>=0.1.21",
+  "pydantic>=2.7.0",
+  "python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+mcp-research-lab = "mcp_research_lab.server:run"
+
+[tool.black]
+line-length = 100
+
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
